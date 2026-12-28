@@ -28,7 +28,13 @@ Built as a companion web app to [`sec-credit-derivatives-nlp`](https://github.co
 
 ```text
 cds-search-engine/
-├── Data/               # Extracted SEC filing tables organized by CIK / form / accession number
+├── data/                   # Extracted SEC filing tables organized by CIK / form / accession number
+├── dataset/                # Processed datasets
+├── images/                 # App screenshots and figures
+├── notebooks/              # Exploration and preprocessing notebooks
+├── search-app/             # Flask RESTful search web application
+├── unified-csv-test-data/  # Unified test CSVs
+├── uploads/                # Uploaded report staging directory
 ├── requirements.txt
 └── LICENSE
 ```

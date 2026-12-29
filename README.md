@@ -9,6 +9,8 @@
 [![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
 [![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)](https://flask.palletsprojects.com/)
 
+> **Status: Archived** — Companion to an HKU undergraduate thesis (2019), preserved as a historical reference with no active maintenance.
+
 </div>
 
 ---
